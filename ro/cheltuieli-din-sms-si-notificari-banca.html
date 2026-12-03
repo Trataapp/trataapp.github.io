@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6816365297">
+<title>Cheltuieli din SMS-urile și notificările băncii | Trata</title>
+<meta name="description" content="Trata înregistrează cumpărăturile cu cardul din SMS-urile băncii, iar pe iOS 27 și din notificările aplicației bancare. Fără acces la banking.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101315" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://trataapp.github.io/ro/cheltuieli-din-sms-si-notificari-banca.html">
+<link rel="alternate" hreflang="ru" href="https://trataapp.github.io/ru/uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">
+<link rel="alternate" hreflang="ro" href="https://trataapp.github.io/ro/cheltuieli-din-sms-si-notificari-banca.html">
+<link rel="alternate" hreflang="x-default" href="https://trataapp.github.io/ru/uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Trata">
+<meta property="og:title" content="Evidența cheltuielilor din SMS-urile și notificările băncii">
+<meta property="og:description" content="Trata înregistrează cumpărăturile cu cardul din SMS-urile băncii, iar pe iOS 27 și din notificările aplicației bancare. Fără acces la banking.">
+<meta property="og:url" content="https://trataapp.github.io/ro/cheltuieli-din-sms-si-notificari-banca.html">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://trataapp.github.io/trata-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evidența cheltuielilor din SMS-urile și notificările băncii">
+<meta name="twitter:description" content="Trata înregistrează cumpărăturile cu cardul din SMS-urile băncii, iar pe iOS 27 și din notificările aplicației bancare. Fără acces la banking.">
+<meta name="twitter:image" content="https://trataapp.github.io/trata-social.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../trata-favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../trata-touch-icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../trata-icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+.brand-mark { overflow: hidden; }
+.brand-mark img { display: block; width: 36px; height: 36px; }
+.lang a[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
+.store-badge { display: inline-block; margin: 6px 0 4px; line-height: 0; }
+.store-badge img { display: block; height: 52px; width: auto; }
+.hero .lead { color: rgba(255, 255, 255, 0.85); }
+.steps { padding-left: 24px; }
+.steps li { margin: 0 0 8px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 280px)); gap: 14px; margin: 0 0 14px; }
+.shots figure { margin: 0; min-width: 0; }
+.shots a { display: block; border-radius: 20px; overflow: hidden; background: #081511; border: 1px solid var(--hairline); }
+.shots img, .shots video { display: block; width: 100%; height: auto; }
+.shots video { border-radius: 20px; background: #000; border: 1px solid var(--hairline); }
+.shots figcaption { margin: 10px 2px 0; color: var(--text-secondary); font-size: 14px; }
+.note { color: var(--text-secondary); font-size: 15px; }
+.faq-title { margin: 28px 0 12px; }
+.cta h2 { margin: 0 0 8px; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ro","mainEntity":[{"@type":"Question","name":"Are nevoie Trata de acces la banking?","acceptedAnswer":{"@type":"Answer","text":"Nu. Trata nu cere date de autentificare și nu se conectează la bancă. Primește doar textul SMS-ului sau al notificării de la automatizarea din Scurtături, îl citește pe iPhone și nu-l păstrează."}},{"@type":"Question","name":"Pot înregistra din notificările băncii pe iOS 26?","acceptedAnswer":{"@type":"Answer","text":"Nu, notificările aplicației bancare Trata le folosește pe iOS 27. Pe iOS 26 și versiunile mai vechi cumpărăturile se înregistrează din SMS-urile băncii și prin automatizarea Portofel."}},{"@type":"Question","name":"Banca mea nu e în listă. Va funcționa?","acceptedAnswer":{"@type":"Answer","text":"Trata citește mesajele după indicii generale, așa că poate înțelege și alte bănci. Dacă un mesaj nu e înțeles sau e citit greșit, trimite-i textul echipei de asistență și vom adăuga formatul băncii tale."}},{"@type":"Question","name":"Transferurile și alimentările se notează drept cheltuieli?","acceptedAnswer":{"@type":"Answer","text":"Nu. Despre încasări, transferuri, rambursări și retrageri de numerar Trata te întreabă mai întâi și nu le înregistrează singură drept cheltuieli."}},{"@type":"Question","name":"Trata păstrează textul mesajelor?","acceptedAnswer":{"@type":"Answer","text":"Nu. Textul e citit pe iPhone și nu se păstrează nicăieri. Jurnalul înregistrării automate stă doar pe acest iPhone și nu conține textul mesajelor."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"><img src="../trata-favicon.png" width="36" height="36" alt=""></span>
+      Trata
+    </a>
+    <nav class="nav" aria-label="Secțiunile site-ului">
+      <a href="../index.html">Acasă</a>
+      <a href="../support.html#ro">Asistență</a>
+      <a href="../privacy.html#ro">Confidențialitate</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="lang" aria-label="Язык / Limbă">
+    <a href="../ru/uchet-rashodov-po-sms-i-uvedomleniyam-banka.html" hreflang="ru" lang="ru">Русский</a>
+    <a href="cheltuieli-din-sms-si-notificari-banca.html" hreflang="ro" lang="ro" aria-current="true">Română</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Evidența cheltuielilor din SMS-urile și notificările băncii</h1>
+    <p class="lead">Plătești cu cardul fizic sau online? Trata înregistrează astfel de cumpărături din SMS-urile băncii, iar pe iOS 27 — și din notificările aplicației bancare. Fără autentificare în banking și fără acces la cont: textul mesajului e citit chiar pe iPhone și nu se păstrează nicăieri.</p>
+    <a class="store-badge" href="https://apps.apple.com/app/id6816365297"><img src="../appstore-white-ro.svg" width="156" height="52" alt="Descarcă din App Store"></a>
+  </section>
+
+<section class="card">
+<h2>Ce face Trata cu mesajul băncii</h2>
+<ul>
+  <li>Cumpărătura cu cardul — în magazin, online sau un abonament — o înregistrează singură: suma, moneda și comerciantul.</li>
+  <li>Despre încasări, rambursări, transferuri și retrageri de numerar te întreabă mai întâi, nu le notează pe tăcute.</li>
+  <li>Codurile de confirmare, reclamele și mesajele despre tranzacții respinse le ignoră. Același mesaj nu-l înregistrează a doua oară.</li>
+  <li>Dacă Apple Pay a înregistrat deja cumpărătura, notificarea băncii o completează, nu o dublează.</li>
+  <li>Un comerciant nou vine fără categorie, în Categorizează cumpărăturile pe Acasă. Alegi categoria o dată, iar Trata o reține.</li>
+  <li>În setările contului introdu ultimele 4 cifre ale cardului — cumpărăturile cu acest card se vor înregistra în acel cont.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>iOS 27: notificările aplicației bancare</h2>
+<ol class="steps">
+  <li>În Trata deschide Meniu → Înregistrare automată → „Conectează” și adaugă scurtătura Trata.</li>
+  <li>În scurtătură, în blocul „Notificare”, atinge „Aplicație” și alege aplicația băncii tale. Dacă banca trimite și SMS-uri, adaugă „Mesaje” cu +.</li>
+  <li>Atinge ⌄ și pornește „Automatizare”.</li>
+  <li>Revino în Trata și atinge „Verifică”. Prima notificare a băncii îți arată că totul funcționează.</li>
+</ol>
+<p class="note">Scurtături arată doar aplicațiile instalate pe acest iPhone. Notificările băncii trebuie să ajungă pe același iPhone — verifică în Configurări → Notificări.</p>
+</section>
+
+<section class="card">
+<h2>iOS 26 și mai vechi: SMS-urile băncii</h2>
+<ol class="steps">
+  <li>În Scurtături deschide „Automatizare” → + → „Mesaj”.</li>
+  <li>La „Mesajul conține” scrie un cuvânt care apare în fiecare SMS de la bancă — de exemplu codul valutei, MDL.</li>
+  <li>Alege „Executare imediată” și atinge „Înainte”.</li>
+  <li>Alege scurtătura Trata pe care ți-o propune aplicația și atinge „OK”.</li>
+</ol>
+<p>Toți pașii, cu indicații, sunt în Trata: Meniu → Înregistrare automată. Plățile Apple Pay la casă, pe orice versiune iOS, le preia <a href="evidenta-automata-cumparaturi-iphone.html">automatizarea Portofel</a>.</p>
+</section>
+
+<div class="shots" role="group" aria-label="Ecran Trata">
+<figure><a href="../trata-ro-02.webp"><img src="../trata-ro-02.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Trata · Înregistrare automată. Ai plătit — e deja notat"></a><figcaption>Cumpărături înregistrate în Istoric</figcaption></figure>
+</div>
+
+<section class="card">
+<h2>Ce bănci înțelege Trata</h2>
+<p>Trata citește mesajul după indicii, nu după șablonul unei singure bănci: suma de lângă codul valutei, soldul după „sold” sau „disponibil”, comerciantul după „la”, „în” sau „at”. De aceea înțelege texte în română, rusă și engleză, cu sume în lei, euro, dolari și alte monede.</p>
+<p><b>Moldova.</b> Citirea a fost verificată pe mesaje de la maib, Moldindconbank (MICB) și Victoriabank.</p>
+<p>Dacă Trata a înregistrat greșit o cumpărătură sau nu a înțeles mesajul, trimite-i textul echipei de asistență (numărul cardului și soldul le poți înlocui cu asteriscuri) — vom adăuga formatul băncii tale.</p>
+</section>
+
+<section class="card">
+<h2>Cât costă</h2>
+<p>Înregistrarea automată — și prin Portofel, și din mesajele băncii — e gratuită în primele 7 zile de la conectare, apoi funcționează cu Trata Pro. Introducerea manuală, Acasă, Istoric, Conturi, Analiză și bugetul lunar sunt gratuite în Trata. Trata Pro înseamnă un abonament lunar sau anual cu 7 zile gratuite ori acces pe viață.</p>
+</section>
+
+<h2 class="faq-title">Întrebări frecvente</h2>
+<details>
+<summary>Are nevoie Trata de acces la banking?</summary>
+<p>Nu. Trata nu cere date de autentificare și nu se conectează la bancă. Primește doar textul SMS-ului sau al notificării de la automatizarea din Scurtături, îl citește pe iPhone și nu-l păstrează.</p>
+</details>
+<details>
+<summary>Pot înregistra din notificările băncii pe iOS 26?</summary>
+<p>Nu, notificările aplicației bancare Trata le folosește pe iOS 27. Pe iOS 26 și versiunile mai vechi cumpărăturile se înregistrează din SMS-urile băncii și prin automatizarea Portofel.</p>
+</details>
+<details>
+<summary>Banca mea nu e în listă. Va funcționa?</summary>
+<p>Trata citește mesajele după indicii generale, așa că poate înțelege și alte bănci. Dacă un mesaj nu e înțeles sau e citit greșit, trimite-i textul echipei de asistență și vom adăuga formatul băncii tale.</p>
+</details>
+<details>
+<summary>Transferurile și alimentările se notează drept cheltuieli?</summary>
+<p>Nu. Despre încasări, transferuri, rambursări și retrageri de numerar Trata te întreabă mai întâi și nu le înregistrează singură drept cheltuieli.</p>
+</details>
+<details>
+<summary>Trata păstrează textul mesajelor?</summary>
+<p>Nu. Textul e citit pe iPhone și nu se păstrează nicăieri. Jurnalul înregistrării automate stă doar pe acest iPhone și nu conține textul mesajelor.</p>
+</details>
+
+<section class="card cta">
+<h2>Lasă cumpărăturile să se noteze singure</h2>
+<p>Descarcă Trata și conectează banca din Meniu → Înregistrare automată. Nu-ți trebuie datele de autentificare în banking.</p>
+<a class="store-badge" href="https://apps.apple.com/app/id6816365297"><picture><source srcset="../appstore-white-ro.svg" media="(prefers-color-scheme: dark)"><img src="../appstore-black-ro.svg" width="156" height="52" alt="Descarcă din App Store"></picture></a>
+</section>
+
+<section class="card">
+  <h2>Mai multe pe această temă</h2>
+  <ul class="links">
+    <li><a href="evidenta-automata-cumparaturi-iphone.html"><span>Evidența automată a cumpărăturilor pe iPhone<small>Plata cu telefonul se notează singură</small></span></a></li>
+    <li><a href="evidenta-abonamentelor.html"><span>Evidența abonamentelor<small>Cât plătești pe lună pentru abonamente</small></span></a></li>
+    <li><a href="../guide/?t=setup&amp;ios=27&amp;lang=ro"><span>Ghid cu video<small>Configurarea înregistrării automate, pas cu pas</small></span></a></li>
+    <li><a href="../index.html#ro"><span>Trata — pagina principală<small>Toate funcțiile și ecranele aplicației</small></span></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Trata · <a href="../support.html#ro">Asistență</a> · <a href="../privacy.html#ro">Confidențialitate</a> · <a href="mailto:tratasupport@gmail.com">tratasupport@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

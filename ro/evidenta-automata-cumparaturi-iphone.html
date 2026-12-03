@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6816365297">
+<title>Evidența automată a cumpărăturilor pe iPhone | Trata</title>
+<meta name="description" content="Ai plătit cu iPhone-ul la casă — cumpărătura s-a notat singură. Cum configurezi Trata prin Scurtături și Portofel pe iOS 26 și iOS 27: pași și video.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101315" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://trataapp.github.io/ro/evidenta-automata-cumparaturi-iphone.html">
+<link rel="alternate" hreflang="ru" href="https://trataapp.github.io/ru/avtomaticheskij-uchet-pokupok-iphone.html">
+<link rel="alternate" hreflang="ro" href="https://trataapp.github.io/ro/evidenta-automata-cumparaturi-iphone.html">
+<link rel="alternate" hreflang="x-default" href="https://trataapp.github.io/ru/avtomaticheskij-uchet-pokupok-iphone.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Trata">
+<meta property="og:title" content="Evidența automată a cumpărăturilor pe iPhone">
+<meta property="og:description" content="Ai plătit cu iPhone-ul la casă — cumpărătura s-a notat singură. Cum configurezi Trata prin Scurtături și Portofel pe iOS 26 și iOS 27: pași și video.">
+<meta property="og:url" content="https://trataapp.github.io/ro/evidenta-automata-cumparaturi-iphone.html">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://trataapp.github.io/trata-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evidența automată a cumpărăturilor pe iPhone">
+<meta name="twitter:description" content="Ai plătit cu iPhone-ul la casă — cumpărătura s-a notat singură. Cum configurezi Trata prin Scurtături și Portofel pe iOS 26 și iOS 27: pași și video.">
+<meta name="twitter:image" content="https://trataapp.github.io/trata-social.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../trata-favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../trata-touch-icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../trata-icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+.brand-mark { overflow: hidden; }
+.brand-mark img { display: block; width: 36px; height: 36px; }
+.lang a[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
+.store-badge { display: inline-block; margin: 6px 0 4px; line-height: 0; }
+.store-badge img { display: block; height: 52px; width: auto; }
+.hero .lead { color: rgba(255, 255, 255, 0.85); }
+.steps { padding-left: 24px; }
+.steps li { margin: 0 0 8px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 280px)); gap: 14px; margin: 0 0 14px; }
+.shots figure { margin: 0; min-width: 0; }
+.shots a { display: block; border-radius: 20px; overflow: hidden; background: #081511; border: 1px solid var(--hairline); }
+.shots img, .shots video { display: block; width: 100%; height: auto; }
+.shots video { border-radius: 20px; background: #000; border: 1px solid var(--hairline); }
+.shots figcaption { margin: 10px 2px 0; color: var(--text-secondary); font-size: 14px; }
+.note { color: var(--text-secondary); font-size: 15px; }
+.faq-title { margin: 28px 0 12px; }
+.cta h2 { margin: 0 0 8px; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ro","mainEntity":[{"@type":"Question","name":"Trebuie să conectez banca la Trata?","acceptedAnswer":{"@type":"Answer","text":"Nu. Trata nu îți cere datele de autentificare în banking și nu se conectează la bancă. Suma și comerciantul vin de la automatizarea Portofel din aplicația Scurtături de pe iPhone-ul tău."}},{"@type":"Question","name":"De ce nu s-a înregistrat o cumpărătură?","acceptedAnswer":{"@type":"Answer","text":"Verifică dacă în automatizare e bifat cardul cu care ai plătit, dacă e aleasă „Executare imediată” (iOS 26) sau e pornit comutatorul „Automatizare” (iOS 27) și dacă scurtătura are acces la Trata. Plățile online nu ajung la automatizarea Portofel."}},{"@type":"Question","name":"Funcționează pe iOS 26?","acceptedAnswer":{"@type":"Answer","text":"Da. Pe iOS 26 și versiunile mai vechi creezi automatizarea Portofel o dată, manual; pe iOS 27 ea vine odată cu scurtătura Trata. Pașii pentru ambele versiuni sunt pe site și în aplicație."}},{"@type":"Question","name":"Nu se dublează cumpărătura dacă și banca trimite o notificare?","acceptedAnswer":{"@type":"Answer","text":"Nu. Dacă Apple Pay a înregistrat deja cumpărătura, notificarea băncii o completează, nu o dublează."}},{"@type":"Question","name":"Cât costă înregistrarea automată?","acceptedAnswer":{"@type":"Answer","text":"Primele 7 zile de la conectare sunt gratuite. Apoi cumpărăturile se notează singure cu Trata Pro: abonament lunar sau anual cu 7 zile gratuite ori acces pe viață. Fără abonament, Trata prinde cumpărătura și te întreabă dacă s-o salveze."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"><img src="../trata-favicon.png" width="36" height="36" alt=""></span>
+      Trata
+    </a>
+    <nav class="nav" aria-label="Secțiunile site-ului">
+      <a href="../index.html">Acasă</a>
+      <a href="../support.html#ro">Asistență</a>
+      <a href="../privacy.html#ro">Confidențialitate</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="lang" aria-label="Язык / Limbă">
+    <a href="../ru/avtomaticheskij-uchet-pokupok-iphone.html" hreflang="ru" lang="ru">Русский</a>
+    <a href="evidenta-automata-cumparaturi-iphone.html" hreflang="ro" lang="ro" aria-current="true">Română</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Evidența automată a cumpărăturilor pe iPhone</h1>
+    <p class="lead">Ai plătit cu iPhone-ul la casă — cumpărătura e deja în Trata: suma, comerciantul și ora se notează singure. Nu trebuie să conectezi banca și nici să-i introduci parola: totul merge prin aplicația Scurtături, inclusă în iPhone.</p>
+    <a class="store-badge" href="https://apps.apple.com/app/id6816365297"><img src="../appstore-white-ro.svg" width="156" height="52" alt="Descarcă din App Store"></a>
+  </section>
+
+<section class="card">
+<h2>Cum funcționează</h2>
+<p>În Scurtături există automatizări personale. Una dintre ele pornește când apropii de terminal iPhone-ul cu un card din Portofel (Wallet). Trata îți dă scurtătura gata făcută „Purchases to Trata”: automatizarea îi transmite suma și comerciantul, iar Trata salvează cumpărătura în Istoric și o include imediat în bugetul lunii și în Disponibil azi.</p>
+<p>Pentru un comerciant nou alegi categoria o singură dată — apoi Trata o reține. Trata nu se conectează la bancă, nu vede extrasul și nu face plăți.</p>
+</section>
+
+<div class="shots" role="group" aria-label="Ecrane Trata">
+<figure><a href="../trata-ro-02.webp"><img src="../trata-ro-02.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Trata · Înregistrare automată. Ai plătit cu telefonul — e deja notat"></a><figcaption>Cumpărături marcate „Înregistrat automat” în Istoric</figcaption></figure>
+<figure><a href="../trata-ro-01.webp"><img src="../trata-ro-01.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Trata · Acasă. Toată luna, într-o cifră"></a><figcaption>Acasă: toată luna, într-o cifră</figcaption></figure>
+</div>
+
+<section class="card">
+<h2>Configurare pe iOS 27</h2>
+<p>Pe iOS 27 automatizarea vine odată cu scurtătura — trebuie doar pornită.</p>
+<ol class="steps">
+  <li>În Trata deschide Meniu → Înregistrare automată și atinge „Conectează”.</li>
+  <li>Adaugă scurtătura — va apărea în Scurtături cu numele „Purchases to Trata”.</li>
+  <li>În scurtătură atinge + și alege „Portofel” — e la finalul listei.</li>
+  <li>Dacă banca îți trimite notificări despre cumpărături, în blocul „Notificare” atinge „Aplicație” și alege banca ta. Dacă nu trimite, lasă doar „Portofel”.</li>
+  <li>La fiecare bloc atinge ⌄ și pornește „Automatizare”: automatizările primite vin oprite.</li>
+  <li>Revino în Trata și atinge „Verifică”. Dacă Scurtături cere acces la Trata, alege „Permiteți”.</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>Configurare pe iOS 26 și versiunile mai vechi</h2>
+<p>Înainte de iOS 27, automatizarea Portofel o creezi tu — o singură dată.</p>
+<ol class="steps">
+  <li>În Trata: Meniu → Înregistrare automată → „Conectează”, apoi „Adaugă scurtătura”. În meniu alege Scurtături și atinge „Adăugați scurtătura”.</li>
+  <li>Deschide Scurtături, jos atinge „Automatizare”, apoi „Automatizare nouă” (sau +, dacă ai deja automatizări).</li>
+  <li>Derulează lista în jos și alege „Portofel”.</li>
+  <li>Bifează cardurile cu care plătești și alege „Executare imediată” — altfel iPhone-ul îți va cere confirmarea după fiecare plată.</li>
+  <li>Atinge „Înainte” și alege „Purchases to Trata” la Scurtăturile mele.</li>
+  <li>În Trata atinge „Verifică” și permite accesul: „Permiteți” sau „Permiteți întotdeauna”, nu „Permiteți o dată”.</li>
+</ol>
+</section>
+
+<div class="shots" role="group" aria-label="Ghiduri video">
+<figure><video controls playsinline preload="none" width="600" height="1304" poster="../guide/setup-27-ro.jpg" aria-label="Video: configurarea înregistrării automate pe iOS 27"><source src="../guide/setup-27-ro.mp4" type="video/mp4"></video><figcaption>Video: configurare pe iOS 27</figcaption></figure>
+<figure><video controls playsinline preload="none" width="600" height="1304" poster="../guide/setup-26-ro.jpg" aria-label="Video: configurarea înregistrării automate pe iOS 26 și mai vechi"><source src="../guide/setup-26-ro.mp4" type="video/mp4"></video><figcaption>Video: configurare pe iOS 26 și mai vechi</figcaption></figure>
+</div>
+
+<p class="note">Același ghid, cu imagini la fiecare pas: <a href="../guide/?t=setup&amp;ios=27&amp;lang=ro">iOS 27</a> · <a href="../guide/?t=setup&amp;ios=26&amp;lang=ro">iOS 26 și mai vechi</a>. Prima plată la casă îți arată dacă automatizarea funcționează.</p>
+
+<section class="card">
+<h2>Ce se înregistrează automat</h2>
+<ul>
+  <li>Cumpărăturile plătite cu iPhone-ul prin Apple Pay la terminal — în magazin sau la cafenea.</li>
+  <li>Plățile online nu ajung la automatizarea Portofel. Pe acestea, ca și plățile cu cardul fizic, Trata le poate înregistra <a href="cheltuieli-din-sms-si-notificari-banca.html">din SMS-urile și notificările băncii</a>.</li>
+  <li>Numerarul și cumpărăturile de dinainte de configurare le adaugi manual, din câteva atingeri. Poți și să scanezi bonul, să folosești Siri sau widgeturile ori să imporți o captură a extrasului din Portofel.</li>
+  <li>Pentru un card ajunge o singură automatizare: două pot înregistra aceeași cumpărătură de două ori.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Cât costă</h2>
+<p>Introducerea manuală, Acasă, Istoric, Conturi, Analiză și bugetul lunar sunt gratuite în Trata. Înregistrarea automată e gratuită în primele 7 zile de la conectare. Apoi cumpărăturile se notează singure cu Trata Pro: abonament lunar sau anual cu 7 zile gratuite ori acces pe viață. Fără abonament, Trata tot prinde cumpărătura și te întreabă dacă s-o salveze.</p>
+<p>Fără cont și fără reclame. Înregistrările stau pe iPhone și, dacă iCloud e activat, în baza ta de date privată din iCloud — dezvoltatorul nu are acces la ea.</p>
+</section>
+
+<h2 class="faq-title">Întrebări frecvente</h2>
+<details>
+<summary>Trebuie să conectez banca la Trata?</summary>
+<p>Nu. Trata nu îți cere datele de autentificare în banking și nu se conectează la bancă. Suma și comerciantul vin de la automatizarea Portofel din aplicația Scurtături de pe iPhone-ul tău.</p>
+</details>
+<details>
+<summary>De ce nu s-a înregistrat o cumpărătură?</summary>
+<p>Verifică dacă în automatizare e bifat cardul cu care ai plătit, dacă e aleasă „Executare imediată” (iOS 26) sau e pornit comutatorul „Automatizare” (iOS 27) și dacă scurtătura are acces la Trata. Plățile online nu ajung la automatizarea Portofel.</p>
+</details>
+<details>
+<summary>Funcționează pe iOS 26?</summary>
+<p>Da. Pe iOS 26 și versiunile mai vechi creezi automatizarea Portofel o dată, manual; pe iOS 27 ea vine odată cu scurtătura Trata. Pașii pentru ambele versiuni sunt pe site și în aplicație.</p>
+</details>
+<details>
+<summary>Nu se dublează cumpărătura dacă și banca trimite o notificare?</summary>
+<p>Nu. Dacă Apple Pay a înregistrat deja cumpărătura, notificarea băncii o completează, nu o dublează.</p>
+</details>
+<details>
+<summary>Cât costă înregistrarea automată?</summary>
+<p>Primele 7 zile de la conectare sunt gratuite. Apoi cumpărăturile se notează singure cu Trata Pro: abonament lunar sau anual cu 7 zile gratuite ori acces pe viață. Fără abonament, Trata prinde cumpărătura și te întreabă dacă s-o salveze.</p>
+</details>
+
+<section class="card cta">
+<h2>Configureaz-o o singură dată</h2>
+<p>Descarcă Trata, deschide Meniu → Înregistrare automată și atinge „Conectează” — de acolo, cumpărăturile se notează singure.</p>
+<a class="store-badge" href="https://apps.apple.com/app/id6816365297"><picture><source srcset="../appstore-white-ro.svg" media="(prefers-color-scheme: dark)"><img src="../appstore-black-ro.svg" width="156" height="52" alt="Descarcă din App Store"></picture></a>
+</section>
+
+<section class="card">
+  <h2>Mai multe pe această temă</h2>
+  <ul class="links">
+    <li><a href="../guide/?t=setup&amp;ios=27&amp;lang=ro"><span>Ghid cu video<small>Configurarea înregistrării automate, pas cu pas</small></span></a></li>
+    <li><a href="cheltuieli-din-sms-si-notificari-banca.html"><span>Cheltuieli din SMS-urile și notificările băncii<small>Cumpărături cu cardul și online</small></span></a></li>
+    <li><a href="evidenta-abonamentelor.html"><span>Evidența abonamentelor<small>Cât plătești pe lună pentru abonamente</small></span></a></li>
+    <li><a href="../index.html#ro"><span>Trata — pagina principală<small>Toate funcțiile și ecranele aplicației</small></span></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Trata · <a href="../support.html#ro">Asistență</a> · <a href="../privacy.html#ro">Confidențialitate</a> · <a href="mailto:tratasupport@gmail.com">tratasupport@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
