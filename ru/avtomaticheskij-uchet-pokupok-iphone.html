@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6816365297">
+<title>Автоматический учёт покупок на iPhone — Trata</title>
+<meta name="description" content="Заплатили iPhone на кассе — покупка записалась сама. Как настроить автозапись Trata через «Команды» и Wallet на iOS 26 и iOS 27: шаги и видео.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101315" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://trataapp.github.io/ru/avtomaticheskij-uchet-pokupok-iphone.html">
+<link rel="alternate" hreflang="ru" href="https://trataapp.github.io/ru/avtomaticheskij-uchet-pokupok-iphone.html">
+<link rel="alternate" hreflang="ro" href="https://trataapp.github.io/ro/evidenta-automata-cumparaturi-iphone.html">
+<link rel="alternate" hreflang="x-default" href="https://trataapp.github.io/ru/avtomaticheskij-uchet-pokupok-iphone.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Trata">
+<meta property="og:title" content="Автоматический учёт покупок на iPhone">
+<meta property="og:description" content="Заплатили iPhone на кассе — покупка записалась сама. Как настроить автозапись Trata через «Команды» и Wallet на iOS 26 и iOS 27: шаги и видео.">
+<meta property="og:url" content="https://trataapp.github.io/ru/avtomaticheskij-uchet-pokupok-iphone.html">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:image" content="https://trataapp.github.io/trata-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Автоматический учёт покупок на iPhone">
+<meta name="twitter:description" content="Заплатили iPhone на кассе — покупка записалась сама. Как настроить автозапись Trata через «Команды» и Wallet на iOS 26 и iOS 27: шаги и видео.">
+<meta name="twitter:image" content="https://trataapp.github.io/trata-social.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../trata-favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../trata-touch-icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../trata-icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+.brand-mark { overflow: hidden; }
+.brand-mark img { display: block; width: 36px; height: 36px; }
+.lang a[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
+.store-badge { display: inline-block; margin: 6px 0 4px; line-height: 0; }
+.store-badge img { display: block; height: 52px; width: auto; }
+.hero .lead { color: rgba(255, 255, 255, 0.85); }
+.steps { padding-left: 24px; }
+.steps li { margin: 0 0 8px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 280px)); gap: 14px; margin: 0 0 14px; }
+.shots figure { margin: 0; min-width: 0; }
+.shots a { display: block; border-radius: 20px; overflow: hidden; background: #081511; border: 1px solid var(--hairline); }
+.shots img, .shots video { display: block; width: 100%; height: auto; }
+.shots video { border-radius: 20px; background: #000; border: 1px solid var(--hairline); }
+.shots figcaption { margin: 10px 2px 0; color: var(--text-secondary); font-size: 14px; }
+.note { color: var(--text-secondary); font-size: 15px; }
+.faq-title { margin: 28px 0 12px; }
+.cta h2 { margin: 0 0 8px; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Нужно ли подключать банк к Trata?","acceptedAnswer":{"@type":"Answer","text":"Нет. Trata не просит логин и пароль от интернет-банка и не подключается к банку. Сумму и продавца передаёт автоматизация Wallet в приложении «Команды» на вашем iPhone."}},{"@type":"Question","name":"Почему покупка не записалась?","acceptedAnswer":{"@type":"Answer","text":"Проверьте, что в автоматизации выбрана карта, которой вы платили, что включён «Немедленный запуск» (iOS 26) или переключатель «Автоматизация» (iOS 27) и что команде разрешён доступ к Trata. Оплаты онлайн автоматизация Wallet не записывает."}},{"@type":"Question","name":"Работает ли автозапись на iOS 26?","acceptedAnswer":{"@type":"Answer","text":"Да. На iOS 26 и раньше автоматизацию Wallet нужно один раз создать вручную, на iOS 27 она приходит вместе с командой Trata. Пошаговые инструкции для обеих версий есть на сайте и внутри приложения."}},{"@type":"Question","name":"Не запишется ли покупка дважды, если банк тоже пришлёт уведомление?","acceptedAnswer":{"@type":"Answer","text":"Нет. Если покупку уже записал Apple Pay, уведомление банка её дополнит, а не повторит."}},{"@type":"Question","name":"Сколько стоит автозапись?","acceptedAnswer":{"@type":"Answer","text":"Первые 7 дней после подключения — бесплатно. Затем покупки пишутся сами с Trata Pro: подписка на месяц или год с 7 днями бесплатно либо покупка навсегда. Без подписки Trata поймает покупку и спросит, сохранить ли её."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"><img src="../trata-favicon.png" width="36" height="36" alt=""></span>
+      Trata
+    </a>
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="../index.html">Главная</a>
+      <a href="../support.html">Поддержка</a>
+      <a href="../privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="lang" aria-label="Язык / Limbă">
+    <a href="avtomaticheskij-uchet-pokupok-iphone.html" hreflang="ru" lang="ru" aria-current="true">Русский</a>
+    <a href="../ro/evidenta-automata-cumparaturi-iphone.html" hreflang="ro" lang="ro">Română</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Автоматический учёт покупок на iPhone</h1>
+    <p class="lead">Заплатили iPhone на кассе — покупка уже в Trata (по-русски «Трата»): сумма, продавец и время записываются сами. Банк подключать не нужно, пароль от него тоже: всё работает через встроенное в iPhone приложение «Команды».</p>
+    <a class="store-badge" href="https://apps.apple.com/app/id6816365297"><img src="../appstore-white-ru.svg" width="156" height="52" alt="Загрузите в App Store"></a>
+  </section>
+
+<section class="card">
+<h2>Как это работает</h2>
+<p>В «Командах» есть личные автоматизации. Одна из них срабатывает, когда вы прикладываете iPhone с картой из Wallet к терминалу. Trata даёт готовую команду «Purchases to Trata»: автоматизация передаёт ей сумму и продавца, а Trata сохраняет покупку в «Историю» и сразу учитывает её в бюджете месяца и в «Можно сегодня».</p>
+<p>Для нового продавца выберите категорию один раз — дальше Trata запомнит её сама. Trata не подключается к банку, не видит выписку и не проводит платежи.</p>
+</section>
+
+<div class="shots" role="group" aria-label="Экраны Trata">
+<figure><a href="../trata-ru-02.webp"><img src="../trata-ru-02.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Trata · Автозапись. Заплатили телефоном — покупка уже записана"></a><figcaption>Покупки с пометкой «Автозапись» в «Истории»</figcaption></figure>
+<figure><a href="../trata-ru-01.webp"><img src="../trata-ru-01.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Trata · Обзор. Весь месяц одной цифрой"></a><figcaption>«Обзор»: весь месяц одной цифрой</figcaption></figure>
+</div>
+
+<section class="card">
+<h2>Настройка на iOS 27</h2>
+<p>На iOS 27 автоматизация приходит вместе с командой — остаётся её включить.</p>
+<ol class="steps">
+  <li>В Trata откройте «Меню» → «Автозапись» и нажмите «Подключить».</li>
+  <li>Добавьте команду — она появится в «Командах» под названием «Purchases to Trata».</li>
+  <li>В команде нажмите «+» и выберите «Wallet» — он внизу списка.</li>
+  <li>Если банк присылает уведомления о покупках, в блоке «Уведомление» нажмите «Приложение» и выберите свой банк. Не присылает — оставьте только «Wallet».</li>
+  <li>У каждого блока нажмите ⌄ и включите «Автоматизация»: присланные автоматизации приходят выключенными.</li>
+  <li>Вернитесь в Trata и нажмите «Проверить». Если «Команды» спросят доступ к Trata, выберите «Разрешить».</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>Настройка на iOS 26 и раньше</h2>
+<p>До iOS 27 автоматизацию Wallet создаёте вы сами — один раз.</p>
+<ol class="steps">
+  <li>В Trata: «Меню» → «Автозапись» → «Подключить», затем «Добавить команду». В меню выберите «Команды» и нажмите «Добавить».</li>
+  <li>Откройте «Команды», внизу нажмите «Автоматизация», затем «Новая автоматизация» (или «+», если автоматизации уже есть).</li>
+  <li>Прокрутите список вниз и выберите «Wallet».</li>
+  <li>Отметьте карты, которыми платите, и выберите «Немедленный запуск» — иначе iPhone после каждой оплаты будет ждать вашего нажатия.</li>
+  <li>Нажмите «Далее» и в «Моих быстрых командах» выберите «Purchases to Trata».</li>
+  <li>В Trata нажмите «Проверить» и разрешите доступ: «Разрешить» или «Разрешать всегда», но не «Разрешить один раз».</li>
+</ol>
+</section>
+
+<div class="shots" role="group" aria-label="Видеоинструкции">
+<figure><video controls playsinline preload="none" width="600" height="1304" poster="../guide/setup-27-ru.jpg" aria-label="Видео: настройка автозаписи на iOS 27"><source src="../guide/setup-27-ru.mp4" type="video/mp4"></video><figcaption>Видео: настройка на iOS 27</figcaption></figure>
+<figure><video controls playsinline preload="none" width="600" height="1304" poster="../guide/setup-26-ru.jpg" aria-label="Видео: настройка автозаписи на iOS 26 и раньше"><source src="../guide/setup-26-ru.mp4" type="video/mp4"></video><figcaption>Видео: настройка на iOS 26 и раньше</figcaption></figure>
+</div>
+
+<p class="note">Та же инструкция с картинками к каждому шагу: <a href="../guide/?t=setup&amp;ios=27&amp;lang=ru">iOS 27</a> · <a href="../guide/?t=setup&amp;ios=26&amp;lang=ru">iOS 26 и раньше</a>. Работает ли автоматизация, покажет первая оплата на кассе.</p>
+
+<section class="card">
+<h2>Что записывается автоматически</h2>
+<ul>
+  <li>Покупки, оплаченные iPhone через Apple Pay у терминала — в магазине или кафе.</li>
+  <li>Оплаты онлайн автоматизация Wallet не видит. Их, как и покупки пластиковой картой, Trata может записывать <a href="uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">по SMS и уведомлениям банка</a>.</li>
+  <li>Наличные и покупки, сделанные до настройки, добавьте вручную — это пара нажатий. Есть и скан чека, Siri, виджеты, импорт со скриншота выписки Wallet.</li>
+  <li>Для одной карты достаточно одной автоматизации: две могут записать одну покупку дважды.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Сколько стоит</h2>
+<p>Ручной ввод, «Обзор», «История», «Счета», «Аналитика» и бюджет месяца в Trata бесплатны. Автозапись бесплатна первые 7 дней после подключения. Дальше покупки пишутся сами с Trata Pro: подписка на месяц или год с 7 днями бесплатно либо покупка навсегда. Без подписки Trata всё равно поймает покупку и спросит, сохранить ли её.</p>
+<p>Регистрации и рекламы нет. Записи хранятся на iPhone и, если включён iCloud, в вашей приватной базе iCloud — у разработчика к ней доступа нет.</p>
+</section>
+
+<h2 class="faq-title">Частые вопросы</h2>
+<details>
+<summary>Нужно ли подключать банк к Trata?</summary>
+<p>Нет. Trata не просит логин и пароль от интернет-банка и не подключается к банку. Сумму и продавца передаёт автоматизация Wallet в приложении «Команды» на вашем iPhone.</p>
+</details>
+<details>
+<summary>Почему покупка не записалась?</summary>
+<p>Проверьте, что в автоматизации выбрана карта, которой вы платили, что включён «Немедленный запуск» (iOS 26) или переключатель «Автоматизация» (iOS 27) и что команде разрешён доступ к Trata. Оплаты онлайн автоматизация Wallet не записывает.</p>
+</details>
+<details>
+<summary>Работает ли автозапись на iOS 26?</summary>
+<p>Да. На iOS 26 и раньше автоматизацию Wallet нужно один раз создать вручную, на iOS 27 она приходит вместе с командой Trata. Пошаговые инструкции для обеих версий есть на сайте и внутри приложения.</p>
+</details>
+<details>
+<summary>Не запишется ли покупка дважды, если банк тоже пришлёт уведомление?</summary>
+<p>Нет. Если покупку уже записал Apple Pay, уведомление банка её дополнит, а не повторит.</p>
+</details>
+<details>
+<summary>Сколько стоит автозапись?</summary>
+<p>Первые 7 дней после подключения — бесплатно. Затем покупки пишутся сами с Trata Pro: подписка на месяц или год с 7 днями бесплатно либо покупка навсегда. Без подписки Trata поймает покупку и спросит, сохранить ли её.</p>
+</details>
+
+<section class="card cta">
+<h2>Настройте автозапись один раз</h2>
+<p>Скачайте Trata, откройте «Меню» → «Автозапись» и нажмите «Подключить» — дальше покупки записываются сами.</p>
+<a class="store-badge" href="https://apps.apple.com/app/id6816365297"><picture><source srcset="../appstore-white-ru.svg" media="(prefers-color-scheme: dark)"><img src="../appstore-black-ru.svg" width="156" height="52" alt="Загрузите в App Store"></picture></a>
+</section>
+
+<section class="card">
+  <h2>Ещё по теме</h2>
+  <ul class="links">
+    <li><a href="../guide/?t=setup&amp;ios=27&amp;lang=ru"><span>Инструкция с видео<small>Подключение автозаписи шаг за шагом</small></span></a></li>
+    <li><a href="uchet-rashodov-po-sms-i-uvedomleniyam-banka.html"><span>Учёт расходов по уведомлениям и SMS банка<small>Покупки картой и онлайн</small></span></a></li>
+    <li><a href="uchet-podpisok.html"><span>Учёт подписок<small>Сколько уходит на подписки в месяц</small></span></a></li>
+    <li><a href="../index.html"><span>Trata — главная страница<small>Все возможности и экраны приложения</small></span></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Trata · <a href="../support.html">Поддержка</a> · <a href="../privacy.html">Конфиденциальность</a> · <a href="mailto:tratasupport@gmail.com">tratasupport@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

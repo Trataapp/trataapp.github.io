@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6816365297">
+<title>Учёт расходов по уведомлениям и SMS банка — Trata</title>
+<meta name="description" content="Trata записывает покупки картой по SMS банка, а на iOS 27 — и по уведомлениям банковского приложения. Без входа в банк. Молдова и Казахстан.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101315" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://trataapp.github.io/ru/uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">
+<link rel="alternate" hreflang="ru" href="https://trataapp.github.io/ru/uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">
+<link rel="alternate" hreflang="ro" href="https://trataapp.github.io/ro/cheltuieli-din-sms-si-notificari-banca.html">
+<link rel="alternate" hreflang="x-default" href="https://trataapp.github.io/ru/uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Trata">
+<meta property="og:title" content="Учёт расходов по уведомлениям и SMS банка">
+<meta property="og:description" content="Trata записывает покупки картой по SMS банка, а на iOS 27 — и по уведомлениям банковского приложения. Без входа в банк. Молдова и Казахстан.">
+<meta property="og:url" content="https://trataapp.github.io/ru/uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:image" content="https://trataapp.github.io/trata-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Учёт расходов по уведомлениям и SMS банка">
+<meta name="twitter:description" content="Trata записывает покупки картой по SMS банка, а на iOS 27 — и по уведомлениям банковского приложения. Без входа в банк. Молдова и Казахстан.">
+<meta name="twitter:image" content="https://trataapp.github.io/trata-social.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../trata-favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../trata-touch-icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../trata-icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+.brand-mark { overflow: hidden; }
+.brand-mark img { display: block; width: 36px; height: 36px; }
+.lang a[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
+.store-badge { display: inline-block; margin: 6px 0 4px; line-height: 0; }
+.store-badge img { display: block; height: 52px; width: auto; }
+.hero .lead { color: rgba(255, 255, 255, 0.85); }
+.steps { padding-left: 24px; }
+.steps li { margin: 0 0 8px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 280px)); gap: 14px; margin: 0 0 14px; }
+.shots figure { margin: 0; min-width: 0; }
+.shots a { display: block; border-radius: 20px; overflow: hidden; background: #081511; border: 1px solid var(--hairline); }
+.shots img, .shots video { display: block; width: 100%; height: auto; }
+.shots video { border-radius: 20px; background: #000; border: 1px solid var(--hairline); }
+.shots figcaption { margin: 10px 2px 0; color: var(--text-secondary); font-size: 14px; }
+.note { color: var(--text-secondary); font-size: 15px; }
+.faq-title { margin: 28px 0 12px; }
+.cta h2 { margin: 0 0 8px; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Нужен ли Trata доступ к интернет-банку?","acceptedAnswer":{"@type":"Answer","text":"Нет. Trata не просит логин и пароль и не подключается к банку. Она получает только текст SMS или уведомления от автоматизации в «Командах», разбирает его на iPhone и не сохраняет."}},{"@type":"Question","name":"Можно ли записывать по уведомлениям банка на iOS 26?","acceptedAnswer":{"@type":"Answer","text":"Нет, уведомления банковского приложения Trata использует на iOS 27. На iOS 26 и раньше покупки записываются по SMS банка и через автоматизацию Wallet."}},{"@type":"Question","name":"Моего банка нет в списке. Будет ли работать?","acceptedAnswer":{"@type":"Answer","text":"Trata разбирает сообщения по общим признакам, поэтому может понять и другие банки. Если сообщение не разобрано или разобрано неверно, пришлите его текст в поддержку — добавим формат вашего банка."}},{"@type":"Question","name":"Запишутся ли переводы и пополнения как расходы?","acceptedAnswer":{"@type":"Answer","text":"Нет. О зачислениях, переводах, возвратах и снятии наличных Trata спрашивает и сама не записывает их расходом."}},{"@type":"Question","name":"Сохраняет ли Trata текст сообщений?","acceptedAnswer":{"@type":"Answer","text":"Нет. Текст разбирается на iPhone и нигде не сохраняется. Журнал запусков автозаписи хранится только на этом iPhone и без текста сообщений."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"><img src="../trata-favicon.png" width="36" height="36" alt=""></span>
+      Trata
+    </a>
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="../index.html">Главная</a>
+      <a href="../support.html">Поддержка</a>
+      <a href="../privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="lang" aria-label="Язык / Limbă">
+    <a href="uchet-rashodov-po-sms-i-uvedomleniyam-banka.html" hreflang="ru" lang="ru" aria-current="true">Русский</a>
+    <a href="../ro/cheltuieli-din-sms-si-notificari-banca.html" hreflang="ro" lang="ro">Română</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Учёт расходов по уведомлениям и SMS банка</h1>
+    <p class="lead">Платите пластиковой картой или онлайн? Trata (по-русски «Трата») записывает такие покупки по SMS банка, а на iOS 27 — и по уведомлениям банковского приложения. Без входа в интернет-банк и без доступа к счёту: текст сообщения разбирается прямо на iPhone и нигде не сохраняется.</p>
+    <a class="store-badge" href="https://apps.apple.com/app/id6816365297"><img src="../appstore-white-ru.svg" width="156" height="52" alt="Загрузите в App Store"></a>
+  </section>
+
+<section class="card">
+<h2>Что Trata делает с сообщением банка</h2>
+<ul>
+  <li>Покупку картой — в магазине, в интернете, по подписке — записывает сама: сумма, валюта и продавец.</li>
+  <li>О зачислениях, возвратах, переводах и снятии наличных спрашивает, а не записывает их молча.</li>
+  <li>Коды подтверждения, рекламу и сообщения об отказе пропускает. То же сообщение второй раз не записывает.</li>
+  <li>Если покупку уже записал Apple Pay, уведомление банка её дополнит, а не задвоит.</li>
+  <li>Новый продавец приходит без категории — в «Разобрать покупки» на «Обзоре». Выберите категорию один раз, дальше Trata запомнит.</li>
+  <li>Впишите в настройках счёта последние 4 цифры карты — её покупки будут записываться на этот счёт.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>iOS 27: уведомления банковского приложения</h2>
+<ol class="steps">
+  <li>В Trata откройте «Меню» → «Автозапись» → «Подключить» и добавьте команду Trata.</li>
+  <li>В команде, в блоке «Уведомление», нажмите «Приложение» и выберите приложение своего банка. Если банк присылает и SMS — добавьте «Сообщения» через «+».</li>
+  <li>Нажмите ⌄ и включите «Автоматизация».</li>
+  <li>Вернитесь в Trata и нажмите «Проверить». Что всё работает, покажет первое уведомление банка.</li>
+</ol>
+<p class="note">«Команды» показывают только приложения, установленные на этом iPhone. Уведомления банка должны приходить на этот же iPhone — проверьте в настройках iPhone → «Уведомления».</p>
+</section>
+
+<section class="card">
+<h2>iOS 26 и раньше: SMS банка</h2>
+<ol class="steps">
+  <li>В «Командах» откройте «Автоматизация» → «+» → «Сообщение».</li>
+  <li>В «Сообщение содержит» впишите слово, которое есть в каждом SMS банка, — например код валюты: MDL или KZT.</li>
+  <li>Выберите «Немедленный запуск» и нажмите «Далее».</li>
+  <li>Выберите команду Trata, которую предложит приложение, и нажмите «Готово».</li>
+</ol>
+<p>Все шаги с подсказками — в Trata: «Меню» → «Автозапись». Покупки Apple Pay на кассе на любой версии iOS записывает <a href="avtomaticheskij-uchet-pokupok-iphone.html">автоматизация Wallet</a>.</p>
+</section>
+
+<div class="shots" role="group" aria-label="Экран Trata">
+<figure><a href="../trata-ru-02.webp"><img src="../trata-ru-02.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Trata · Автозапись. Заплатили — покупка уже записана"></a><figcaption>Записанные покупки в «Истории»</figcaption></figure>
+</div>
+
+<section class="card">
+<h2>Какие банки понимает Trata</h2>
+<p>Trata разбирает сообщение по признакам, а не по шаблону одного банка: сумма рядом с кодом валюты, остаток после слов «баланс», «sold» или «disponibil», продавец после «в», «la» или «at». Поэтому она понимает текст на русском, румынском и английском и суммы в леях, тенге, сомах, сумах, драмах и манатах.</p>
+<p><b>Молдова.</b> Разбор проверен на сообщениях maib, Moldindconbank (MICB) и Victoriabank.</p>
+<p><b>Казахстан.</b> Учтены форматы сообщений Kaspi и Halyk Bank — по опубликованным образцам. Как банк присылает уведомления на ваш iPhone, зависит от его приложения и настроек.</p>
+<p><b>Кыргызстан, Узбекистан, Армения, Азербайджан.</b> Отдельных форматов местных банков пока нет — работает общий разбор по признакам.</p>
+<p>Если Trata записала покупку неправильно или не поняла сообщение, пришлите его текст в поддержку (номер карты и остаток можно заменить звёздочками) — добавим формат вашего банка.</p>
+</section>
+
+<section class="card">
+<h2>Сколько стоит</h2>
+<p>Автозапись — и через Wallet, и по сообщениям банка — бесплатна первые 7 дней после подключения, дальше работает с Trata Pro. Ручной ввод, «Обзор», «История», «Счета», «Аналитика» и бюджет месяца в Trata бесплатны. Trata Pro — подписка на месяц или год с 7 днями бесплатно либо покупка навсегда.</p>
+</section>
+
+<h2 class="faq-title">Частые вопросы</h2>
+<details>
+<summary>Нужен ли Trata доступ к интернет-банку?</summary>
+<p>Нет. Trata не просит логин и пароль и не подключается к банку. Она получает только текст SMS или уведомления от автоматизации в «Командах», разбирает его на iPhone и не сохраняет.</p>
+</details>
+<details>
+<summary>Можно ли записывать по уведомлениям банка на iOS 26?</summary>
+<p>Нет, уведомления банковского приложения Trata использует на iOS 27. На iOS 26 и раньше покупки записываются по SMS банка и через автоматизацию Wallet.</p>
+</details>
+<details>
+<summary>Моего банка нет в списке. Будет ли работать?</summary>
+<p>Trata разбирает сообщения по общим признакам, поэтому может понять и другие банки. Если сообщение не разобрано или разобрано неверно, пришлите его текст в поддержку — добавим формат вашего банка.</p>
+</details>
+<details>
+<summary>Запишутся ли переводы и пополнения как расходы?</summary>
+<p>Нет. О зачислениях, переводах, возвратах и снятии наличных Trata спрашивает и сама не записывает их расходом.</p>
+</details>
+<details>
+<summary>Сохраняет ли Trata текст сообщений?</summary>
+<p>Нет. Текст разбирается на iPhone и нигде не сохраняется. Журнал запусков автозаписи хранится только на этом iPhone и без текста сообщений.</p>
+</details>
+
+<section class="card cta">
+<h2>Пусть покупки записываются сами</h2>
+<p>Скачайте Trata и подключите банк в «Меню» → «Автозапись». Логин и пароль от банка не понадобятся.</p>
+<a class="store-badge" href="https://apps.apple.com/app/id6816365297"><picture><source srcset="../appstore-white-ru.svg" media="(prefers-color-scheme: dark)"><img src="../appstore-black-ru.svg" width="156" height="52" alt="Загрузите в App Store"></picture></a>
+</section>
+
+<section class="card">
+  <h2>Ещё по теме</h2>
+  <ul class="links">
+    <li><a href="avtomaticheskij-uchet-pokupok-iphone.html"><span>Автоматический учёт покупок на iPhone<small>Оплата телефоном записывается сама</small></span></a></li>
+    <li><a href="uchet-podpisok.html"><span>Учёт подписок<small>Сколько уходит на подписки в месяц</small></span></a></li>
+    <li><a href="../guide/?t=setup&amp;ios=27&amp;lang=ru"><span>Инструкция с видео<small>Подключение автозаписи шаг за шагом</small></span></a></li>
+    <li><a href="../index.html"><span>Trata — главная страница<small>Все возможности и экраны приложения</small></span></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Trata · <a href="../support.html">Поддержка</a> · <a href="../privacy.html">Конфиденциальность</a> · <a href="mailto:tratasupport@gmail.com">tratasupport@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
