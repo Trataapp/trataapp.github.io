@@ -8,12 +8,18 @@
       "title": {
         "ru": "Деньги дела отдельно от личных",
         "en": "Business money, apart from yours",
-        "ro": "Banii afacerii, separat de ai tăi"
+        "ro": "Banii afacerii, separat de ai tăi",
+        "uk": "Гроші справи окремо від особистих",
+        "it": "I soldi dell’attività separati dai tuoi",
+        "es": "El dinero del negocio, aparte del tuyo"
       },
       "body": {
-        "ru": "В «Моих делах» — чистая прибыль месяца, счета дела и записи клиентов на одном экране.",
+        "ru": "В «Бизнесе» — чистая прибыль месяца, счета дела и записи клиентов на одном экране.",
         "en": "Business now shows the month’s net profit, business accounts and client bookings on one screen.",
-        "ro": "La Afaceri vezi pe un singur ecran profitul net al lunii, conturile afacerii și programările clienților."
+        "ro": "La Afaceri vezi pe un singur ecran profitul net al lunii, conturile afacerii și programările clienților.",
+        "uk": "У «Бізнесі» — чистий прибуток місяця, рахунки справи й записи клієнтів на одному екрані.",
+        "it": "In “Attività” vedi in un’unica schermata l’utile netto del mese, i conti dell’attività e gli appuntamenti dei clienti.",
+        "es": "En “Negocios” ves en una sola pantalla la ganancia neta del mes, las cuentas del negocio y las citas de los clientes."
       },
       "action": {
         "kind": "route",
