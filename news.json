@@ -25,29 +25,6 @@
       "audience": "all"
     },
     {
-      "id": "2026-12-autorecord-resume",
-      "date": "2026-12-15",
-      "type": "new",
-      "title": {
-        "ru": "Автозапись: продолжить с того же шага",
-        "en": "Automatic logging: pick up where you left off",
-        "ro": "Înregistrare automată: continui de unde ai rămas",
-        "uk": "Автозапис: продовжити з того ж кроку",
-        "it": "Registrazione automatica: riprendi da dove eri rimasto",
-        "es": "Registro automático: sigue donde lo dejaste"
-      },
-      "body": {
-        "ru": "Не закончили настройку автозаписи? На «Обзоре» появится карточка «Автозапись: вы на шаге …». «Продолжить» вернёт на тот же шаг.",
-        "en": "Didn’t finish setting up automatic logging? Home will show a card “Automatic logging: you’re on step …”. Continue takes you back to the same step.",
-        "ro": "Nu ai terminat de configurat înregistrarea automată? Pe Acasă apare cardul „Înregistrare automată: ești la pasul …”. Continuă te duce înapoi la același pas.",
-        "uk": "Не завершили налаштування автозапису? В «Огляді» з’явиться картка «Автозапис: ви на кроці …». «Продовжити» поверне на той самий крок.",
-        "it": "Non hai finito di configurare la registrazione automatica? In Home comparirà la scheda “Registrazione automatica: sei al passaggio …”. “Continua” ti riporta allo stesso passaggio.",
-        "es": "¿No terminaste de configurar el registro automático? En Inicio aparecerá la tarjeta “Registro automático: vas en el paso …”. “Continuar” te lleva al mismo paso."
-      },
-      "minBuild": 88,
-      "audience": "all"
-    },
-    {
       "id": "2026-11-business-screen",
       "date": "2026-11-08",
       "type": "new",
