@@ -2,6 +2,52 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-subcategories",
+      "date": "2026-12-15",
+      "type": "new",
+      "title": {
+        "ru": "Подкатегории",
+        "en": "Subcategories",
+        "ro": "Subcategorii",
+        "uk": "Підкатегорії",
+        "it": "Sottocategorie",
+        "es": "Subcategorías"
+      },
+      "body": {
+        "ru": "Разбейте категорию на части: например, «Кафе и рестораны» — на «Кофе» и «Обеды». Добавить: «Настройки → Категории» → нужная категория. Подкатегорию выбирают при вводе траты, а «Аналитика» покажет расходы по подкатегориям.",
+        "en": "Split a category into parts: for example, Cafés and restaurants into Coffee and Lunches. To add one: Settings → Categories → the category you need. You pick the subcategory when you add an expense, and Analytics shows spending by subcategory.",
+        "ro": "Împarte o categorie în părți: de exemplu, Cafenele și restaurante în Cafea și Prânzuri. Ca să adaugi: Setări → Categorii → categoria dorită. Subcategoria o alegi când adaugi o cheltuială, iar Analiză arată cheltuielile pe subcategorii.",
+        "uk": "Розбийте категорію на частини: наприклад, «Кафе й ресторани» — на «Кава» та «Обіди». Додати: «Налаштування → Категорії» → потрібна категорія. Підкатегорію обирають під час запису витрати, а «Аналітика» покаже витрати за підкатегоріями.",
+        "it": "Dividi una categoria in parti: per esempio, “Bar e ristoranti” in “Caffè” e “Pranzi”. Per aggiungerle: Impostazioni → Categorie → la categoria che ti serve. La sottocategoria si sceglie quando aggiungi una spesa, e “Analisi” mostra le spese per sottocategoria.",
+        "es": "Divide una categoría en partes: por ejemplo, “Cafés y restaurantes” en “Café” y “Almuerzos”. Para agregarlas: Configuración → Categorías → la categoría que quieras. La subcategoría se elige al agregar un gasto, y “Análisis” muestra los gastos por subcategoría."
+      },
+      "minBuild": 90,
+      "audience": "all"
+    },
+    {
+      "id": "2026-12-autorecord-resume",
+      "date": "2026-12-15",
+      "type": "new",
+      "title": {
+        "ru": "Автозапись: продолжить с того же шага",
+        "en": "Automatic logging: pick up where you left off",
+        "ro": "Înregistrare automată: continui de unde ai rămas",
+        "uk": "Автозапис: продовжити з того ж кроку",
+        "it": "Registrazione automatica: riprendi da dove eri rimasto",
+        "es": "Registro automático: sigue donde lo dejaste"
+      },
+      "body": {
+        "ru": "Не закончили настройку автозаписи? На «Обзоре» появится карточка «Автозапись: вы на шаге …». «Продолжить» вернёт на тот же шаг.",
+        "en": "Didn’t finish setting up automatic logging? Home will show a card “Automatic logging: you’re on step …”. Continue takes you back to the same step.",
+        "ro": "Nu ai terminat de configurat înregistrarea automată? Pe Acasă apare cardul „Înregistrare automată: ești la pasul …”. Continuă te duce înapoi la același pas.",
+        "uk": "Не завершили налаштування автозапису? В «Огляді» з’явиться картка «Автозапис: ви на кроці …». «Продовжити» поверне на той самий крок.",
+        "it": "Non hai finito di configurare la registrazione automatica? In Home comparirà la scheda “Registrazione automatica: sei al passaggio …”. “Continua” ti riporta allo stesso passaggio.",
+        "es": "¿No terminaste de configurar el registro automático? En Inicio aparecerá la tarjeta “Registro automático: vas en el paso …”. “Continuar” te lleva al mismo paso."
+      },
+      "minBuild": 88,
+      "audience": "all"
+    },
+    {
       "id": "2026-11-business-screen",
       "date": "2026-11-08",
       "type": "new",
