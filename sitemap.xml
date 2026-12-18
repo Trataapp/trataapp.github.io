@@ -92,4 +92,30 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://trataapp.github.io/ru/uchet-podpisok.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://trataapp.github.io/ru/uchet-podpisok.html"/>
   </url>
+  <url>
+    <loc>https://trataapp.github.io/ru/kaspi-gold-apple-pay-uchet-rashodov.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://trataapp.github.io/ru/maib-apple-pay-uchet-rashodov.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://trataapp.github.io/ro/maib-apple-pay-evidenta-cheltuielilor.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trataapp.github.io/ru/maib-apple-pay-uchet-rashodov.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trataapp.github.io/ru/maib-apple-pay-uchet-rashodov.html"/>
+  </url>
+  <url>
+    <loc>https://trataapp.github.io/ro/maib-apple-pay-evidenta-cheltuielilor.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://trataapp.github.io/ro/maib-apple-pay-evidenta-cheltuielilor.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trataapp.github.io/ru/maib-apple-pay-uchet-rashodov.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trataapp.github.io/ru/maib-apple-pay-uchet-rashodov.html"/>
+  </url>
+  <url>
+    <loc>https://trataapp.github.io/uk/monobank-apple-pay-oblik-vytrat.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://trataapp.github.io/es/bbva-mexico-apple-pay-registro-de-gastos.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
 </urlset>
