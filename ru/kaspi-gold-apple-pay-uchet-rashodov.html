@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6816365297">
+<title>Учёт расходов с Kaspi Gold на iPhone — Trata</title>
+<meta name="description" content="Платите Kaspi Gold через Apple Pay — Trata сама записывает покупку в тенге: сумма, магазин и время. Без входа в Kaspi.kz и без доступа к счёту.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101315" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://trataapp.github.io/ru/kaspi-gold-apple-pay-uchet-rashodov.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Trata">
+<meta property="og:title" content="Учёт расходов с Kaspi Gold на iPhone">
+<meta property="og:description" content="Платите Kaspi Gold через Apple Pay — Trata сама записывает покупку в тенге: сумма, магазин и время. Без входа в Kaspi.kz и без доступа к счёту.">
+<meta property="og:url" content="https://trataapp.github.io/ru/kaspi-gold-apple-pay-uchet-rashodov.html">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://trataapp.github.io/trata-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Учёт расходов с Kaspi Gold на iPhone">
+<meta name="twitter:description" content="Платите Kaspi Gold через Apple Pay — Trata сама записывает покупку в тенге: сумма, магазин и время. Без входа в Kaspi.kz и без доступа к счёту.">
+<meta name="twitter:image" content="https://trataapp.github.io/trata-social.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../trata-favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../trata-touch-icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../trata-icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+.brand-mark { overflow: hidden; }
+.brand-mark img { display: block; width: 36px; height: 36px; }
+.lang a[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
+.store-badge { display: inline-block; margin: 6px 0 4px; line-height: 0; }
+.store-badge img { display: block; height: 52px; width: auto; }
+.hero .lead { color: rgba(255, 255, 255, 0.85); }
+.steps { padding-left: 24px; }
+.steps li { margin: 0 0 8px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 280px)); gap: 14px; margin: 0 0 14px; }
+.shots figure { margin: 0; min-width: 0; }
+.shots a { display: block; border-radius: 20px; overflow: hidden; background: #081511; border: 1px solid var(--hairline); }
+.shots img, .shots video { display: block; width: 100%; height: auto; }
+.shots video { border-radius: 20px; background: #000; border: 1px solid var(--hairline); }
+.shots figcaption { margin: 10px 2px 0; color: var(--text-secondary); font-size: 14px; }
+.note { color: var(--text-secondary); font-size: 15px; }
+.faq-title { margin: 28px 0 12px; }
+.cta h2 { margin: 0 0 8px; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Нужен ли Trata доступ к Kaspi.kz?","acceptedAnswer":{"@type":"Answer","text":"Нет. Trata не просит логин и пароль и не подключается к банку. Сумму и магазин передаёт автоматизация Wallet в «Командах» на вашем iPhone."}},{"@type":"Question","name":"Почему покупка Kaspi Gold не записалась?","acceptedAnswer":{"@type":"Answer","text":"Проверьте, что Kaspi Gold добавлена в Wallet и вы платили айфоном, что включён переключатель «Автоматизация» (iOS 27) или «Немедленный запуск» с отмеченной Kaspi Gold (iOS 26). Kaspi QR и покупки онлайн автоматизация Wallet не видит."}},{"@type":"Question","name":"Работает ли это с другими картами?","acceptedAnswer":{"@type":"Answer","text":"Да — с любой картой, которой вы платите через Apple Pay. Для каждой карты достаточно одной автоматизации."}},{"@type":"Question","name":"Видит ли Trata номер карты или остаток?","acceptedAnswer":{"@type":"Answer","text":"Нет. Trata получает только сумму, магазин и название карты из Wallet. Записи хранятся на iPhone и в вашей приватной базе iCloud — у разработчика к ней доступа нет."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"><img src="../trata-favicon.png" width="36" height="36" alt=""></span>
+      Trata
+    </a>
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="../index.html">Главная</a>
+      <a href="../support.html">Поддержка</a>
+      <a href="../privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Учёт расходов с Kaspi Gold на iPhone</h1>
+    <p class="lead">Kaspi Gold теперь работает в Apple Pay. Заплатили айфоном — Trata (по-русски «Трата») сама записала покупку в тенге: сумма, магазин и время. Входить в Kaspi.kz, давать логин или доступ к счёту не нужно: всё работает через встроенное в iPhone приложение «Команды».</p>
+    <a class="store-badge" href="https://apps.apple.com/app/id6816365297"><img src="../appstore-white-ru.svg" width="156" height="52" alt="Загрузите в App Store"></a>
+  </section>
+<section class="card">
+<h2>Шаг 1. Добавьте Kaspi Gold в Apple Pay</h2>
+<ol class="steps">
+  <li>В приложении Kaspi.kz откройте «Мой Банк» → Kaspi Gold и нажмите «Добавить в Apple Pay».</li>
+  <li>Или откройте Wallet на iPhone, нажмите «+» и следуйте подсказкам.</li>
+</ol>
+<p class="note">Если кнопки нет или карта не добавляется — причины в <a href="https://guide.kaspi.kz/client/ru/gold/apple_pay" rel="noopener">справке Kaspi</a>.</p>
+</section>
+<section class="card">
+<h2>Шаг 2. Подключите автозапись в Trata — iOS 27</h2>
+<ol class="steps">
+  <li>В Trata откройте «Меню» → «Автозапись» и нажмите «Подключить».</li>
+  <li>Добавьте команду — она появится в «Командах» под названием «Purchases to Trata».</li>
+  <li>В команде, в блоке «Уведомление», нажмите «Приложение» и выберите Kaspi.kz — так Trata запишет и покупки, о которых пришлёт банк.</li>
+  <li>Нажмите «+» и выберите «Wallet» — он внизу списка.</li>
+  <li>У обоих блоков нажмите ⌄ и включите «Автоматизация»: присланные автоматизации приходят выключенными.</li>
+  <li>Вернитесь в Trata и нажмите «Проверить». Если «Команды» спросят доступ к Trata, выберите «Разрешить».</li>
+</ol>
+</section>
+<section class="card">
+<h2>iOS 26 и раньше</h2>
+<ol class="steps">
+  <li>В Trata: «Меню» → «Автозапись» → «Подключить», затем «Добавить команду».</li>
+  <li>В «Командах» внизу нажмите «Автоматизация» → «Новая автоматизация» и выберите «Wallet».</li>
+  <li>Отметьте Kaspi Gold и выберите «Немедленный запуск».</li>
+  <li>Нажмите «Далее», выберите «Purchases to Trata», затем в Trata — «Проверить».</li>
+</ol>
+<p class="note">Те же шаги с картинками и видео: <a href="../guide/?t=setup&amp;ios=27&amp;lang=ru">iOS 27</a> · <a href="../guide/?t=setup&amp;ios=26&amp;lang=ru">iOS 26 и раньше</a>.</p>
+</section>
+<div class="shots" role="group" aria-label="Trata">
+<figure><a href="../trata-kz-auto.webp"><img src="../trata-kz-auto.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Trata · покупки по Kaspi Gold записаны сами, в тенге"></a><figcaption>Покупки по карте Gold — в тенге и сразу в нужной категории</figcaption></figure>
+</div>
+<section class="card">
+<h2>Что записывается</h2>
+<ul>
+  <li>Покупки Kaspi Gold через Apple Pay у терминала — сразу, в тенге.</li>
+  <li>Оплату по Kaspi QR и покупки онлайн автоматизация Wallet не видит. На iOS 27 Trata может записать их <a href="uchet-rashodov-po-sms-i-uvedomleniyam-banka.html">по уведомлениям Kaspi.kz</a> — форматы Kaspi учтены по опубликованным образцам. О переводах и пополнениях Trata спрашивает, а не записывает их молча.</li>
+  <li>Новому магазину выберите категорию один раз — дальше Trata запомнит её сама.</li>
+  <li>Наличные добавляются вручную в пару нажатий.</li>
+</ul>
+</section>
+<section class="card">
+<h2>Сколько стоит</h2>
+<p>Ручной ввод, «Обзор», «История», «Счета», «Аналитика» и бюджет месяца в Trata бесплатны. Автозапись бесплатна первые 7 дней после подключения. Дальше покупки пишутся сами с Trata Pro: подписка на месяц или год с 7 днями бесплатно либо покупка навсегда. Без подписки Trata всё равно поймает покупку и спросит, сохранить ли её.</p>
+<p>Trata — независимое приложение, не связанное с Kaspi.kz. Название банка указано, чтобы было понятно, с какой картой это работает.</p>
+</section>
+<h2 class="faq-title">Частые вопросы</h2>
+<details>
+<summary>Нужен ли Trata доступ к Kaspi.kz?</summary>
+<p>Нет. Trata не просит логин и пароль и не подключается к банку. Сумму и магазин передаёт автоматизация Wallet в «Командах» на вашем iPhone.</p>
+</details>
+<details>
+<summary>Почему покупка Kaspi Gold не записалась?</summary>
+<p>Проверьте, что Kaspi Gold добавлена в Wallet и вы платили айфоном, что включён переключатель «Автоматизация» (iOS 27) или «Немедленный запуск» с отмеченной Kaspi Gold (iOS 26). Kaspi QR и покупки онлайн автоматизация Wallet не видит.</p>
+</details>
+<details>
+<summary>Работает ли это с другими картами?</summary>
+<p>Да — с любой картой, которой вы платите через Apple Pay. Для каждой карты достаточно одной автоматизации.</p>
+</details>
+<details>
+<summary>Видит ли Trata номер карты или остаток?</summary>
+<p>Нет. Trata получает только сумму, магазин и название карты из Wallet. Записи хранятся на iPhone и в вашей приватной базе iCloud — у разработчика к ней доступа нет.</p>
+</details>
+<section class="card cta">
+<h2>Пусть покупки Kaspi Gold записываются сами</h2>
+<p>Скачайте Trata, откройте «Меню» → «Автозапись» и нажмите «Подключить».</p>
+<a class="store-badge" href="https://apps.apple.com/app/id6816365297"><picture><source srcset="../appstore-white-ru.svg" media="(prefers-color-scheme: dark)"><img src="../appstore-black-ru.svg" width="156" height="52" alt="Загрузите в App Store"></picture></a>
+</section>
+<section class="card">
+  <h2>Ещё по теме</h2>
+  <ul class="links">
+    <li><a href="avtomaticheskij-uchet-pokupok-iphone.html"><span>Автоматический учёт покупок на iPhone<small>Оплата телефоном записывается сама</small></span></a></li>
+    <li><a href="uchet-rashodov-po-sms-i-uvedomleniyam-banka.html"><span>Учёт расходов по уведомлениям банка<small>Пластиковая карта и покупки онлайн</small></span></a></li>
+    <li><a href="../index.html"><span>Trata — главная страница<small>Все возможности и экраны приложения</small></span></a></li>
+  </ul>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Trata · <a href="../support.html">Поддержка</a> · <a href="../privacy.html">Конфиденциальность</a> · <a href="mailto:tratasupport@gmail.com">tratasupport@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
